@@ -42,19 +42,24 @@
 			<location>C:/Users/matth/Documents/GitHub/Ising_QAP/sol_annealing/.tcls</location>
 		</link>
 		<link>
-			<name>source/pdit_qap_sa.cpp</name>
-			<type>1</type>
-			<location>C:/Users/matth/Documents/GitHub/Ising_QAP/sources/pdit_qap_sa.cpp</location>
+			<name>sol_iqp_annealing/constraints</name>
+			<type>2</type>
+			<location>C:/Users/matth/Documents/GitHub/Ising_QAP/sol_iqp_annealing/.tcls</location>
 		</link>
 		<link>
-			<name>source/pdit_qap_sa.h</name>
+			<name>source/pdit_iqp_sa.cpp</name>
 			<type>1</type>
-			<location>C:/Users/matth/Documents/GitHub/Ising_QAP/sources/pdit_qap_sa.h</location>
+			<location>C:/Users/matth/Documents/GitHub/Ising_QAP/sources/pdit_iqp_sa.cpp</location>
 		</link>
 		<link>
-			<name>testbench/tb_qap.cpp</name>
+			<name>source/pdit_iqp_sa.h</name>
 			<type>1</type>
-			<location>C:/Users/matth/Documents/GitHub/Ising_QAP/sources/tb/tb_qap.cpp</location>
+			<location>C:/Users/matth/Documents/GitHub/Ising_QAP/sources/pdit_iqp_sa.h</location>
+		</link>
+		<link>
+			<name>testbench/tb_iqp.cpp</name>
+			<type>1</type>
+			<location>C:/Users/matth/Documents/GitHub/Ising_QAP/sources/tb/tb_iqp.cpp</location>
 		</link>
 		<link>
 			<name>sol_annealing/constraints/.xml.directive</name>
@@ -70,6 +75,21 @@
 			<name>sol_annealing/constraints/script.tcl</name>
 			<type>1</type>
 			<location>C:/Users/matth/Documents/GitHub/Ising_QAP/sol_annealing/script.tcl</location>
+		</link>
+		<link>
+			<name>sol_iqp_annealing/constraints/.xml.directive</name>
+			<type>1</type>
+			<location>C:/Users/matth/Documents/GitHub/Ising_QAP/sol_iqp_annealing/sol_iqp_annealing.directive</location>
+		</link>
+		<link>
+			<name>sol_iqp_annealing/constraints/directives.tcl</name>
+			<type>1</type>
+			<location>C:/Users/matth/Documents/GitHub/Ising_QAP/sol_iqp_annealing/directives.tcl</location>
+		</link>
+		<link>
+			<name>sol_iqp_annealing/constraints/script.tcl</name>
+			<type>1</type>
+			<location>C:/Users/matth/Documents/GitHub/Ising_QAP/sol_iqp_annealing/script.tcl</location>
 		</link>
 	</linkedResources>
 </projectDescription>

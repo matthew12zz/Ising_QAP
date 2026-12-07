@@ -1,0 +1,171 @@
+<xilinx:hls_fe_msgs>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="D:/AMD_Vivado/Vitis_HLS/2021.2/common/technology/autopilot\ap_int_ref.h:718:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="and_reduce" ARG_PragmaIsValid="1" ARG_PragmaType="unroll" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="D:/AMD_Vivado/Vitis_HLS/2021.2/common/technology/autopilot\ap_int_ref.h:732:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="or_reduce" ARG_PragmaIsValid="1" ARG_PragmaType="unroll" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="D:/AMD_Vivado/Vitis_HLS/2021.2/common/technology/autopilot\ap_int_ref.h:746:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="xor_reduce" ARG_PragmaIsValid="1" ARG_PragmaType="unroll" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="Ising_QAP/sources/pdit_qap_sa.cpp:5:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="step_lfsr" ARG_PragmaIsValid="1" ARG_PragmaType="inline" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="Ising_QAP/sources/pdit_qap_sa.cpp:14:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="jacobian_min" ARG_PragmaIsValid="1" ARG_PragmaType="inline" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="Ising_QAP/sources/pdit_qap_sa.cpp:29:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="sigmoid_thresh" ARG_PragmaIsValid="1" ARG_PragmaType="inline" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="Ising_QAP/sources/pdit_qap_sa.cpp:45:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="sample_pdit_tree" ARG_PragmaIsValid="1" ARG_PragmaType="inline" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="Ising_QAP/sources/pdit_qap_sa.cpp:98:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaContext="directive" ARG_PragmaFunction="pdit_qap_sa" ARG_PragmaIsValid="1" ARG_PragmaOptions="name=pdit_qap_sa" ARG_PragmaType="top" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="Ising_QAP/sources/pdit_qap_sa.cpp:98:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="pdit_qap_sa" ARG_PragmaIsValid="1" ARG_PragmaOptions="m_axi port=F offset=slave bundle=gmem0" ARG_PragmaType="interface" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="Ising_QAP/sources/pdit_qap_sa.cpp:99:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="pdit_qap_sa" ARG_PragmaIsValid="1" ARG_PragmaOptions="m_axi port=D_mat offset=slave bundle=gmem1" ARG_PragmaType="interface" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="Ising_QAP/sources/pdit_qap_sa.cpp:100:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="pdit_qap_sa" ARG_PragmaIsValid="1" ARG_PragmaOptions="m_axi port=perm offset=slave bundle=gmem2" ARG_PragmaType="interface" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="Ising_QAP/sources/pdit_qap_sa.cpp:101:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="pdit_qap_sa" ARG_PragmaIsValid="1" ARG_PragmaOptions="s_axilite port=best_energy" ARG_PragmaType="interface" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="Ising_QAP/sources/pdit_qap_sa.cpp:102:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="pdit_qap_sa" ARG_PragmaIsValid="1" ARG_PragmaOptions="s_axilite port=beta_start" ARG_PragmaType="interface" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="Ising_QAP/sources/pdit_qap_sa.cpp:103:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="pdit_qap_sa" ARG_PragmaIsValid="1" ARG_PragmaOptions="s_axilite port=beta_step" ARG_PragmaType="interface" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="Ising_QAP/sources/pdit_qap_sa.cpp:104:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="pdit_qap_sa" ARG_PragmaIsValid="1" ARG_PragmaOptions="s_axilite port=seed" ARG_PragmaType="interface" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="Ising_QAP/sources/pdit_qap_sa.cpp:105:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="pdit_qap_sa" ARG_PragmaIsValid="1" ARG_PragmaOptions="s_axilite port=num_steps" ARG_PragmaType="interface" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="Ising_QAP/sources/pdit_qap_sa.cpp:106:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="pdit_qap_sa" ARG_PragmaIsValid="1" ARG_PragmaOptions="s_axilite port=return" ARG_PragmaType="interface" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="Ising_QAP/sources/pdit_qap_sa.cpp:112:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="pdit_qap_sa" ARG_PragmaIsValid="1" ARG_PragmaOptions="variable=p complete dim=1" ARG_PragmaType="array_partition" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="Ising_QAP/sources/pdit_qap_sa.cpp:113:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="pdit_qap_sa" ARG_PragmaIsValid="1" ARG_PragmaOptions="variable=p_best complete dim=1" ARG_PragmaType="array_partition" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="Ising_QAP/sources/pdit_qap_sa.cpp:120:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="pdit_qap_sa" ARG_PragmaIsValid="1" ARG_PragmaOptions="II=1" ARG_PragmaType="pipeline" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="Ising_QAP/sources/pdit_qap_sa.cpp:130:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="pdit_qap_sa" ARG_PragmaIsValid="1" ARG_PragmaOptions="II=1" ARG_PragmaType="pipeline" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="Ising_QAP/sources/pdit_qap_sa.cpp:147:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="pdit_qap_sa" ARG_PragmaIsValid="1" ARG_PragmaOptions="variable=cand_j complete" ARG_PragmaType="array_partition" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="Ising_QAP/sources/pdit_qap_sa.cpp:148:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="pdit_qap_sa" ARG_PragmaIsValid="1" ARG_PragmaOptions="variable=delta_E complete" ARG_PragmaType="array_partition" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="Ising_QAP/sources/pdit_qap_sa.cpp:149:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="pdit_qap_sa" ARG_PragmaIsValid="1" ARG_PragmaOptions="variable=scaled_E complete" ARG_PragmaType="array_partition" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="Ising_QAP/sources/pdit_qap_sa.cpp:170:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="pdit_qap_sa" ARG_PragmaIsValid="1" ARG_PragmaOptions="II=1" ARG_PragmaType="pipeline" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="Ising_QAP/sources/pdit_qap_sa.cpp:194:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="pdit_qap_sa" ARG_PragmaIsValid="1" ARG_PragmaType="unroll" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="Ising_QAP/sources/pdit_qap_sa.cpp:211:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="pdit_qap_sa" ARG_PragmaIsValid="1" ARG_PragmaOptions="II=1" ARG_PragmaType="pipeline" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="D:/AMD_Vivado/Vitis_HLS/2021.2/common/technology/autopilot\ap_int_ref.h:718:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="and_reduce" ARG_PragmaIsValid="1" ARG_PragmaType="unroll" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="D:/AMD_Vivado/Vitis_HLS/2021.2/common/technology/autopilot\ap_int_ref.h:732:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="or_reduce" ARG_PragmaIsValid="1" ARG_PragmaType="unroll" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="D:/AMD_Vivado/Vitis_HLS/2021.2/common/technology/autopilot\ap_int_ref.h:746:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="xor_reduce" ARG_PragmaIsValid="1" ARG_PragmaType="unroll" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="Ising_QAP/sources/pdit_iqp_sa.cpp:5:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="step_lfsr" ARG_PragmaIsValid="1" ARG_PragmaType="inline" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="Ising_QAP/sources/pdit_iqp_sa.cpp:14:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="jacobian_min" ARG_PragmaIsValid="1" ARG_PragmaType="inline" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="Ising_QAP/sources/pdit_iqp_sa.cpp:29:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="sigmoid_thresh" ARG_PragmaIsValid="1" ARG_PragmaType="inline" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="Ising_QAP/sources/pdit_iqp_sa.cpp:45:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="sample_pdit_tree" ARG_PragmaIsValid="1" ARG_PragmaType="inline" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="Ising_QAP/sources/pdit_iqp_sa.cpp:178:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="pdit_iqp_sa" ARG_PragmaIsValid="1" ARG_PragmaOptions="m_axi port=Q offset=slave bundle=gmem0" ARG_PragmaType="interface" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="Ising_QAP/sources/pdit_iqp_sa.cpp:179:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="pdit_iqp_sa" ARG_PragmaIsValid="1" ARG_PragmaOptions="m_axi port=c offset=slave bundle=gmem1" ARG_PragmaType="interface" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="Ising_QAP/sources/pdit_iqp_sa.cpp:180:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="pdit_iqp_sa" ARG_PragmaIsValid="1" ARG_PragmaOptions="m_axi port=x_io offset=slave bundle=gmem2" ARG_PragmaType="interface" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="Ising_QAP/sources/pdit_iqp_sa.cpp:181:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="pdit_iqp_sa" ARG_PragmaIsValid="1" ARG_PragmaOptions="s_axilite port=best_energy" ARG_PragmaType="interface" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="Ising_QAP/sources/pdit_iqp_sa.cpp:182:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="pdit_iqp_sa" ARG_PragmaIsValid="1" ARG_PragmaOptions="s_axilite port=beta_start" ARG_PragmaType="interface" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="Ising_QAP/sources/pdit_iqp_sa.cpp:183:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="pdit_iqp_sa" ARG_PragmaIsValid="1" ARG_PragmaOptions="s_axilite port=beta_step" ARG_PragmaType="interface" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="Ising_QAP/sources/pdit_iqp_sa.cpp:184:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="pdit_iqp_sa" ARG_PragmaIsValid="1" ARG_PragmaOptions="s_axilite port=seed" ARG_PragmaType="interface" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="Ising_QAP/sources/pdit_iqp_sa.cpp:185:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="pdit_iqp_sa" ARG_PragmaIsValid="1" ARG_PragmaOptions="s_axilite port=num_steps" ARG_PragmaType="interface" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="Ising_QAP/sources/pdit_iqp_sa.cpp:186:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="pdit_iqp_sa" ARG_PragmaIsValid="1" ARG_PragmaOptions="s_axilite port=return" ARG_PragmaType="interface" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="Ising_QAP/sources/pdit_iqp_sa.cpp:192:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="pdit_iqp_sa" ARG_PragmaIsValid="1" ARG_PragmaOptions="variable=x complete dim=1" ARG_PragmaType="array_partition" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="Ising_QAP/sources/pdit_iqp_sa.cpp:193:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="pdit_iqp_sa" ARG_PragmaIsValid="1" ARG_PragmaOptions="variable=x_best complete dim=1" ARG_PragmaType="array_partition" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="Ising_QAP/sources/pdit_iqp_sa.cpp:201:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="pdit_iqp_sa" ARG_PragmaIsValid="1" ARG_PragmaOptions="II=1" ARG_PragmaType="pipeline" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="Ising_QAP/sources/pdit_iqp_sa.cpp:213:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="pdit_iqp_sa" ARG_PragmaIsValid="1" ARG_PragmaOptions="II=1" ARG_PragmaType="pipeline" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="Ising_QAP/sources/pdit_iqp_sa.cpp:220:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="pdit_iqp_sa" ARG_PragmaIsValid="1" ARG_PragmaOptions="variable=lfsr complete" ARG_PragmaType="array_partition" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="Ising_QAP/sources/pdit_iqp_sa.cpp:223:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="pdit_iqp_sa" ARG_PragmaIsValid="1" ARG_PragmaType="unroll" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="Ising_QAP/sources/pdit_iqp_sa.cpp:237:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="pdit_iqp_sa" ARG_PragmaIsValid="1" ARG_PragmaOptions="II=1" ARG_PragmaType="pipeline" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="Ising_QAP/sources/pdit_iqp_sa.cpp:247:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="pdit_iqp_sa" ARG_PragmaIsValid="1" ARG_PragmaOptions="variable=cand_val complete" ARG_PragmaType="array_partition" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="Ising_QAP/sources/pdit_iqp_sa.cpp:248:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="pdit_iqp_sa" ARG_PragmaIsValid="1" ARG_PragmaOptions="variable=delta_E complete" ARG_PragmaType="array_partition" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="Ising_QAP/sources/pdit_iqp_sa.cpp:249:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="pdit_iqp_sa" ARG_PragmaIsValid="1" ARG_PragmaOptions="variable=scaled_E complete" ARG_PragmaType="array_partition" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="Ising_QAP/sources/pdit_iqp_sa.cpp:254:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="pdit_iqp_sa" ARG_PragmaIsValid="1" ARG_PragmaOptions="II=1" ARG_PragmaType="pipeline" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="Ising_QAP/sources/pdit_iqp_sa.cpp:287:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="pdit_iqp_sa" ARG_PragmaIsValid="1" ARG_PragmaType="unroll" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="Ising_QAP/sources/pdit_iqp_sa.cpp:301:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="pdit_iqp_sa" ARG_PragmaIsValid="1" ARG_PragmaOptions="II = 1" ARG_PragmaType="pipeline" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+</xilinx:hls_fe_msgs>
+

@@ -2,11 +2,16 @@
 <vivadoHLSLog:LogRoot xmlns:vivadoHLSLog="www.xilinx.com/vivadoHLSLog">
   <errorLogs>
     <logs>
-      <synLog/>
+      <synLog>
+        <logs message="Error in llvm-link&#xD;&#xA;    while executing&#xD;&#xA;&quot;source C:/Users/matth/Documents/GitHub/Ising_QAP/sol_iqp_annealing/csynth.tcl&quot;&#xD;&#xA;    invoked from within&#xD;&#xA;&quot;hls::main C:/Users/matth/Documents/GitHub/Ising_QAP/sol_iqp_annealing/csynth.tcl&quot;&#xD;&#xA;    (&quot;uplevel&quot; body line 1)&#xD;&#xA;    invoked from within&#xD;&#xA;&quot;uplevel 1 hls::main {*}$newargs&quot;&#xD;&#xA;    (procedure &quot;hls_proc&quot; line 16)&#xD;&#xA;    invoked from within&#xD;&#xA;&quot;hls_proc [info nameofexecutable] $argv&quot;" projectName="Ising_QAP" solutionName="sol_iqp_annealing" date="2026-12-07T16:15:06.947+0800"/>
+      </synLog>
       <simLog/>
       <mgLog/>
       <packageLog/>
-      <csimLog/>
+      <csimLog>
+        <logs message="ERROR: [SIM 211-100] 'csim_design' failed: compilation error(s)." projectName="Ising_QAP" solutionName="sol_iqp_annealing" date="2026-12-07T16:19:44.272+0800"/>
+        <logs message="ERROR: [SIM 211-100] 'csim_design' failed: compilation error(s)." projectName="Ising_QAP" solutionName="sol_iqp_annealing" date="2026-12-07T16:18:28.923+0800"/>
+      </csimLog>
     </logs>
   </errorLogs>
   <warningLogs>
@@ -61,6 +66,8 @@
       <mgLog/>
       <packageLog/>
       <csimLog>
+        <logs message="WARNING: Bitsize mismatch for ap_[u]int^=ap_[u]int.&#xD;&#xA;Config: N = 16, D = 8, M = 8&#xD;&#xA;HLS Reported Best Energy: -30688&#xD;&#xA;SW Recomputed Energy:     -30688&#xD;&#xA;True Residual ||y-Hx||^2: 1624 (Optimal = 0)&#xD;&#xA;========================================" projectName="Ising_QAP" solutionName="sol_iqp_annealing" date="2026-12-07T16:22:58.786+0800" type="Warning"/>
+        <logs message="WARNING: Bitsize mismatch for ap_[u]int^=ap_[u]int.&#xD;&#xA;WARN========================================&#xD;&#xA;ING: Bitsize mismatch for ap_[u]int^=ap_[u]int." projectName="Ising_QAP" solutionName="sol_iqp_annealing" date="2026-12-07T16:22:58.724+0800" type="Warning"/>
         <logs message="WARNING: Bitsize mismatch for ap_[u]int^=ap_[u]int.&#xD;&#xA;Best Energy Found: 578 (Optimal nug12 = 578)&#xD;&#xA;Best Permutation:  7 11 3 4 8 9 1 5 2 10 6 0 " projectName="Ising_QAP" solutionName="sol_annealing" date="2026-11-26T19:02:53.382+0800" type="Warning"/>
       </csimLog>
     </logs>

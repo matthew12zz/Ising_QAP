@@ -1,0 +1,12 @@
+INFO: [SIM 2] *************** CSIM start ***************
+INFO: [SIM 4] CSIM will launch GCC as the compiler.
+   Compiling ../../../sources/pdit_iqp_sa.cpp in debug mode
+   Generating csim.exe
+========================================
+Config: N = 16, D = 8, M = 8
+HLS Reported Best Energy: -30688
+SW Recomputed Energy:     -30688
+True Residual ||y-Hx||^2: 1624 (Optimal = 0)
+========================================
+INFO: [SIM 1] CSim done with 0 errors.
+INFO: [SIM 3] *************** CSIM finish ***************
