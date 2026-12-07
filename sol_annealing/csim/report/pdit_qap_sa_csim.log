@@ -1,0 +1,8 @@
+INFO: [SIM 2] *************** CSIM start ***************
+INFO: [SIM 4] CSIM will launch GCC as the compiler.
+   Compiling ../../../sources/pdit_qap_sa.cpp in debug mode
+   Generating csim.exe
+Best Energy Found: 578 (Optimal nug12 = 578)
+Best Permutation:  7 11 3 4 8 9 1 5 2 10 6 0 
+INFO: [SIM 1] CSim done with 0 errors.
+INFO: [SIM 3] *************** CSIM finish ***************

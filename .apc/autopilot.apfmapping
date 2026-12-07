@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<autopilotfilemapping:AutoPilotFileMapping xmlns:autopilotfilemapping="www.autoesl.com/autopilotfilemapping">
+  <source>
+    <originFiles name="pdit_qap_sa.h" path="C:\Users\matth\Documents\GitHub\Ising_QAP\sources\pdit_qap_sa.h"/>
+    <originFiles name="pdit_qap_sa.cpp" path="C:\Users\matth\Documents\GitHub\Ising_QAP\sources\pdit_qap_sa.cpp"/>
+  </source>
+  <testbench>
+    <originFiles name="tb_qap.cpp" path="C:\Users\matth\Documents\GitHub\Ising_QAP\sources\tb\tb_qap.cpp"/>
+  </testbench>
+</autopilotfilemapping:AutoPilotFileMapping>

@@ -1,0 +1,49 @@
+<profile>
+
+<section name = "Vitis HLS Report for 'pdit_qap_sa'" level="0">
+<item name = "Date">Thu Nov 26 16:47:53 2026
+</item>
+<item name = "Version">2021.2 (Build 3367213 on Tue Oct 19 02:48:09 MDT 2021)</item>
+<item name = "Project">Ising_QAP</item>
+<item name = "Solution">sol_annealing (Vivado IP Flow Target)</item>
+<item name = "Product family">zynq</item>
+<item name = "Target device">xc7z020-clg400-1</item>
+</section>
+
+<section name = "Performance Estimates" level="0">
+<item name = "Timing">
+<section name = "" level="1">
+<item name = "Summary"><table name="" hasTotal="0">
+<keys size="4">Clock, Target, Estimated, Uncertainty</keys>
+<column name="ap_clk">10.00 ns, 9.773 ns, 2.70 ns</column>
+</table>
+</item>
+</section>
+</item>
+<item name = "Latency">
+<section name = "" level="1">
+<item name = "Summary"><table name="" hasTotal="0">
+<keys size="8">, min, max, min, max, min, max, Type</keys>
+<column name="">511, ?, 5.110 us, ?, 512, ?, no</column>
+</table>
+</item>
+<item name = "Detail">
+<section name = "" level="1">
+<item name = "Instance"><table name="" hasTotal="0">
+<keys size="9">Instance, Module, min, max, min, max, min, max, Type</keys>
+</table>
+</item>
+<item name = "Loop"><table name="" hasTotal="0">
+<keys size="8">Loop Name, min, max, Latency, achieved, target, Count, Pipelined</keys>
+<column name="- LOAD_I">228, 228, 19, -, -, 12, no</column>
+<column name="- INIT_E_I">252, 252, 21, -, -, 12, no</column>
+<column name="- STEP_LOOP">201, ?, 201 ~ 202, -, -, 1 ~ ?, no</column>
+<column name=" + CAND_LOOP">189, 189, 27, -, -, 7, no</column>
+</table>
+</item>
+</section>
+</item>
+</section>
+</item>
+</section>
+</profile>

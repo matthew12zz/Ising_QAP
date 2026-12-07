@@ -1,0 +1,19 @@
+{
+  "configurations": [
+    {
+      "name": "windows-cygwin-gcc-x64",
+      "includePath": [
+        "${workspaceFolder}/**",
+        "D:/AMD_Vivado/Vitis_HLS/2021.2/include"
+      ],
+      "compilerPath": "C:/msys64/usr/bin/gcc.exe",
+      "cStandard": "${default}",
+      "cppStandard": "${default}",
+      "intelliSenseMode": "linux-gcc-x64",
+      "compilerArgs": [
+        ""
+      ]
+    }
+  ],
+  "version": 4
+}

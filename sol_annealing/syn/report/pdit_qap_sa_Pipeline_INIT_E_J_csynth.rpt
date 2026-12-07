@@ -1,0 +1,182 @@
+
+
+================================================================
+== Vitis HLS Report for 'pdit_qap_sa_Pipeline_INIT_E_J'
+================================================================
+* Date:           Thu Nov 26 16:47:57 2026
+
+* Version:        2021.2 (Build 3367213 on Tue Oct 19 02:48:09 MDT 2021)
+* Project:        Ising_QAP
+* Solution:       sol_annealing (Vivado IP Flow Target)
+* Product family: zynq
+* Target device:  xc7z020-clg400-1
+
+
+================================================================
+== Performance Estimates
+================================================================
++ Timing: 
+    * Summary: 
+    +--------+----------+----------+------------+
+    |  Clock |  Target  | Estimated| Uncertainty|
+    +--------+----------+----------+------------+
+    |ap_clk  |  10.00 ns|  5.169 ns|     2.70 ns|
+    +--------+----------+----------+------------+
+
++ Latency: 
+    * Summary: 
+    +---------+---------+----------+----------+-----+-----+---------+
+    |  Latency (cycles) |  Latency (absolute) |  Interval | Pipeline|
+    |   min   |   max   |    min   |    max   | min | max |   Type  |
+    +---------+---------+----------+----------+-----+-----+---------+
+    |       18|       18|  0.180 us|  0.180 us|   18|   18|       no|
+    +---------+---------+----------+----------+-----+-----+---------+
+
+    + Detail: 
+        * Instance: 
+        N/A
+
+        * Loop: 
+        +------------+---------+---------+----------+-----------+-----------+------+----------+
+        |            |  Latency (cycles) | Iteration|  Initiation Interval  | Trip |          |
+        |  Loop Name |   min   |   max   |  Latency |  achieved |   target  | Count| Pipelined|
+        +------------+---------+---------+----------+-----------+-----------+------+----------+
+        |- INIT_E_J  |       16|       16|         6|          1|          1|    12|       yes|
+        +------------+---------+---------+----------+-----------+-----------+------+----------+
+
+
+
+================================================================
+== Utilization Estimates
+================================================================
+* Summary: 
++-----------------+---------+-----+--------+-------+-----+
+|       Name      | BRAM_18K| DSP |   FF   |  LUT  | URAM|
++-----------------+---------+-----+--------+-------+-----+
+|DSP              |        -|    1|       -|      -|    -|
+|Expression       |        -|    -|       0|     54|    -|
+|FIFO             |        -|    -|       -|      -|    -|
+|Instance         |        -|    -|       0|     65|    -|
+|Memory           |        -|    -|       -|      -|    -|
+|Multiplexer      |        -|    -|       -|     54|    -|
+|Register         |        -|    -|      27|      -|    -|
++-----------------+---------+-----+--------+-------+-----+
+|Total            |        0|    1|      27|    173|    0|
++-----------------+---------+-----+--------+-------+-----+
+|Available        |      280|  220|  106400|  53200|    0|
++-----------------+---------+-----+--------+-------+-----+
+|Utilization (%)  |        0|   ~0|      ~0|     ~0|    0|
++-----------------+---------+-----+--------+-------+-----+
+
++ Detail: 
+    * Instance: 
+    +------------------+---------------+---------+----+---+----+-----+
+    |     Instance     |     Module    | BRAM_18K| DSP| FF| LUT| URAM|
+    +------------------+---------------+---------+----+---+----+-----+
+    |mux_124_8_1_1_U8  |mux_124_8_1_1  |        0|   0|  0|  65|    0|
+    +------------------+---------------+---------+----+---+----+-----+
+    |Total             |               |        0|   0|  0|  65|    0|
+    +------------------+---------------+---------+----+---+----+-----+
+
+    * DSP: 
+    +-----------------------------------+--------------------------------+--------------+
+    |              Instance             |             Module             |  Expression  |
+    +-----------------------------------+--------------------------------+--------------+
+    |mac_muladd_16s_16s_32ns_32_4_1_U9  |mac_muladd_16s_16s_32ns_32_4_1  |  i0 * i1 + i2|
+    +-----------------------------------+--------------------------------+--------------+
+
+    * Memory: 
+    N/A
+
+    * FIFO: 
+    N/A
+
+    * Expression: 
+    +----------------------+----------+----+---+----+------------+------------+
+    |     Variable Name    | Operation| DSP| FF| LUT| Bitwidth P0| Bitwidth P1|
+    +----------------------+----------+----+---+----+------------+------------+
+    |add_ln129_fu_190_p2   |         +|   0|  0|  13|           4|           1|
+    |add_ln70_1_fu_226_p2  |         +|   0|  0|  15|           8|           8|
+    |add_ln70_fu_240_p2    |         +|   0|  0|  15|           8|           8|
+    |icmp_ln129_fu_184_p2  |      icmp|   0|  0|   9|           4|           4|
+    |ap_enable_pp0         |       xor|   0|  0|   2|           1|           2|
+    +----------------------+----------+----+---+----+------------+------------+
+    |Total                 |          |   0|  0|  54|          25|          23|
+    +----------------------+----------+----+---+----+------------+------------+
+
+    * Multiplexer: 
+    +--------------------------------------+----+-----------+-----+-----------+
+    |                 Name                 | LUT| Input Size| Bits| Total Bits|
+    +--------------------------------------+----+-----------+-----+-----------+
+    |ap_done_int                           |   9|          2|    1|          2|
+    |ap_enable_reg_pp0_iter1               |   9|          2|    1|          2|
+    |ap_sig_allocacmp_curr_e_V_2_out_load  |   9|          2|   32|         64|
+    |ap_sig_allocacmp_j_2                  |   9|          2|    4|          8|
+    |curr_e_V_2_out_o                      |   9|          2|   32|         64|
+    |j_fu_62                               |   9|          2|    4|          8|
+    +--------------------------------------+----+-----------+-----+-----------+
+    |Total                                 |  54|         12|   74|        148|
+    +--------------------------------------+----+-----------+-----+-----------+
+
+    * Register: 
+    +----------------------------------+---+----+-----+-----------+
+    |               Name               | FF| LUT| Bits| Const Bits|
+    +----------------------------------+---+----+-----+-----------+
+    |add_ln70_1_reg_301                |  8|   0|    8|          0|
+    |ap_CS_fsm                         |  1|   0|    1|          0|
+    |ap_done_reg                       |  1|   0|    1|          0|
+    |ap_enable_reg_pp0_iter1           |  1|   0|    1|          0|
+    |ap_enable_reg_pp0_iter2           |  1|   0|    1|          0|
+    |ap_enable_reg_pp0_iter3           |  1|   0|    1|          0|
+    |ap_enable_reg_pp0_iter4           |  1|   0|    1|          0|
+    |ap_enable_reg_pp0_iter5           |  1|   0|    1|          0|
+    |ap_loop_exit_ready_pp0_iter1_reg  |  1|   0|    1|          0|
+    |ap_loop_exit_ready_pp0_iter2_reg  |  1|   0|    1|          0|
+    |ap_loop_exit_ready_pp0_iter3_reg  |  1|   0|    1|          0|
+    |ap_loop_exit_ready_pp0_iter4_reg  |  1|   0|    1|          0|
+    |j_2_reg_292                       |  4|   0|    4|          0|
+    |j_fu_62                           |  4|   0|    4|          0|
+    +----------------------------------+---+----+-----+-----------+
+    |Total                             | 27|   0|   27|          0|
+    +----------------------------------+---+----+-----+-----------+
+
+
+
+================================================================
+== Interface
+================================================================
+* Summary: 
++-------------------------+-----+-----+------------+-------------------------------+--------------+
+|        RTL Ports        | Dir | Bits|  Protocol  |         Source Object         |    C Type    |
++-------------------------+-----+-----+------------+-------------------------------+--------------+
+|ap_clk                   |   in|    1|  ap_ctrl_hs|  pdit_qap_sa_Pipeline_INIT_E_J|  return value|
+|ap_rst                   |   in|    1|  ap_ctrl_hs|  pdit_qap_sa_Pipeline_INIT_E_J|  return value|
+|ap_start                 |   in|    1|  ap_ctrl_hs|  pdit_qap_sa_Pipeline_INIT_E_J|  return value|
+|ap_done                  |  out|    1|  ap_ctrl_hs|  pdit_qap_sa_Pipeline_INIT_E_J|  return value|
+|ap_idle                  |  out|    1|  ap_ctrl_hs|  pdit_qap_sa_Pipeline_INIT_E_J|  return value|
+|ap_ready                 |  out|    1|  ap_ctrl_hs|  pdit_qap_sa_Pipeline_INIT_E_J|  return value|
+|sub_ln70                 |   in|    8|     ap_none|                       sub_ln70|        scalar|
+|F_loc_V_address0         |  out|    8|   ap_memory|                        F_loc_V|         array|
+|F_loc_V_ce0              |  out|    1|   ap_memory|                        F_loc_V|         array|
+|F_loc_V_q0               |   in|   16|   ap_memory|                        F_loc_V|         array|
+|p_V_1                    |   in|    8|     ap_none|                          p_V_1|        scalar|
+|p_V_2                    |   in|    8|     ap_none|                          p_V_2|        scalar|
+|p_V_3                    |   in|    8|     ap_none|                          p_V_3|        scalar|
+|p_V_4                    |   in|    8|     ap_none|                          p_V_4|        scalar|
+|p_V_5                    |   in|    8|     ap_none|                          p_V_5|        scalar|
+|p_V_6                    |   in|    8|     ap_none|                          p_V_6|        scalar|
+|p_V_7                    |   in|    8|     ap_none|                          p_V_7|        scalar|
+|p_V_8                    |   in|    8|     ap_none|                          p_V_8|        scalar|
+|p_V_9                    |   in|    8|     ap_none|                          p_V_9|        scalar|
+|p_V_10                   |   in|    8|     ap_none|                         p_V_10|        scalar|
+|empty                    |   in|    8|     ap_none|                          empty|        scalar|
+|p_V                      |   in|    8|     ap_none|                            p_V|        scalar|
+|sub_ln70_1               |   in|    8|     ap_none|                     sub_ln70_1|        scalar|
+|D_loc_V_address0         |  out|    8|   ap_memory|                        D_loc_V|         array|
+|D_loc_V_ce0              |  out|    1|   ap_memory|                        D_loc_V|         array|
+|D_loc_V_q0               |   in|   16|   ap_memory|                        D_loc_V|         array|
+|curr_e_V_2_out_i         |   in|   32|     ap_ovld|                 curr_e_V_2_out|       pointer|
+|curr_e_V_2_out_o         |  out|   32|     ap_ovld|                 curr_e_V_2_out|       pointer|
+|curr_e_V_2_out_o_ap_vld  |  out|    1|     ap_ovld|                 curr_e_V_2_out|       pointer|
++-------------------------+-----+-----+------------+-------------------------------+--------------+
+

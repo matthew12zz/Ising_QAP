@@ -1,0 +1,294 @@
+
+
+================================================================
+== Synthesis Summary Report of 'pdit_qap_sa'
+================================================================
++ General Information: 
+    * Date:           Thu Nov 26 16:48:07 2026
+    * Version:        2021.2 (Build 3367213 on Tue Oct 19 02:48:09 MDT 2021)
+    * Project:        Ising_QAP
+    * Solution:       sol_annealing (Vivado IP Flow Target)
+    * Product family: zynq
+    * Target device:  xc7z020-clg400-1
+    
+
++ Performance & Resource Estimates: 
+    
+    PS: '+' for module; 'o' for loop; '*' for dataflow
+    +------------------------------------+--------+-------+---------+-----------+----------+---------+------+----------+--------+---------+-----------+------------+-----+
+    |               Modules              |  Issue |       | Latency |  Latency  | Iteration|         | Trip |          |        |         |           |            |     |
+    |               & Loops              |  Type  | Slack | (cycles)|    (ns)   |  Latency | Interval| Count| Pipelined|  BRAM  |   DSP   |     FF    |     LUT    | URAM|
+    +------------------------------------+--------+-------+---------+-----------+----------+---------+------+----------+--------+---------+-----------+------------+-----+
+    |+ pdit_qap_sa                       |  Timing|  -2.47|        -|          -|         -|        -|     -|        no|  8 (2%)|   3 (1%)|  5284 (4%)|  9609 (18%)|    -|
+    | + pdit_qap_sa_Pipeline_WRITE_OUT   |  Timing|  -0.00|       14|    140.000|         -|       14|     -|        no|       -|        -|   15 (~0%)|   136 (~0%)|    -|
+    |  o WRITE_OUT                       |       -|   7.30|       12|    120.000|         2|        1|    12|       yes|       -|        -|          -|           -|    -|
+    | o LOAD_I                           |       -|   7.30|      228|  2.280e+03|        19|        -|    12|        no|       -|        -|          -|           -|    -|
+    |  + pdit_qap_sa_Pipeline_LOAD_J     |  Timing|  -0.00|       15|    150.000|         -|       15|     -|        no|       -|        -|   49 (~0%)|    97 (~0%)|    -|
+    |   o LOAD_J                         |       -|   7.30|       13|    130.000|         3|        1|    12|       yes|       -|        -|          -|           -|    -|
+    | o INIT_E_I                         |       -|   7.30|      252|  2.520e+03|        21|        -|    12|        no|       -|        -|          -|           -|    -|
+    |  + pdit_qap_sa_Pipeline_INIT_E_J   |       -|   2.13|       18|    180.000|         -|       18|     -|        no|       -|  1 (~0%)|   27 (~0%)|   173 (~0%)|    -|
+    |   o INIT_E_J                       |       -|   7.30|       16|    160.000|         6|        1|    12|       yes|       -|        -|          -|           -|    -|
+    | o STEP_LOOP                        |       -|   7.30|        -|          -|       202|        -|     -|        no|       -|        -|          -|           -|    -|
+    |  o CAND_LOOP                       |       -|   7.30|      189|  1.890e+03|        27|        -|     7|        no|       -|        -|          -|           -|    -|
+    |   + pdit_qap_sa_Pipeline_MAC_LOOP  |       -|   0.75|       18|    180.000|         -|       18|     -|        no|       -|  1 (~0%)|  254 (~0%)|   409 (~0%)|    -|
+    |    o MAC_LOOP                      |       -|   7.30|       16|    160.000|         6|        1|    12|       yes|       -|        -|          -|           -|    -|
+    +------------------------------------+--------+-------+---------+-----------+----------+---------+------+----------+--------+---------+-----------+------------+-----+
+
+
+================================================================
+== HW Interfaces
+================================================================
+* M_AXI
++-------------+------------+---------------+---------+--------+----------+-----------+--------------+--------------+-------------+-------------+-------------------+
+| Interface   | Data Width | Address Width | Latency | Offset | Register | Max Widen | Max Read     | Max Write    | Num Read    | Num Write   | Resource Estimate |
+|             | (SW->HW)   |               |         |        |          | Bitwidth  | Burst Length | Burst Length | Outstanding | Outstanding |                   |
++-------------+------------+---------------+---------+--------+----------+-----------+--------------+--------------+-------------+-------------+-------------------+
+| m_axi_gmem0 | 16 -> 16   | 64            | 0       | slave  | 0        | 0         | 16           | 16           | 16          | 16          | BRAM=2            |
+| m_axi_gmem1 | 16 -> 16   | 64            | 0       | slave  | 0        | 0         | 16           | 16           | 16          | 16          | BRAM=2            |
+| m_axi_gmem2 | 8 -> 8     | 64            | 0       | slave  | 0        | 0         | 16           | 16           | 16          | 16          | BRAM=2            |
++-------------+------------+---------------+---------+--------+----------+-----------+--------------+--------------+-------------+-------------+-------------------+
+
+* S_AXILITE Interfaces
++---------------+------------+---------------+--------+----------+
+| Interface     | Data Width | Address Width | Offset | Register |
++---------------+------------+---------------+--------+----------+
+| s_axi_control | 32         | 7             | 16     | 0        |
++---------------+------------+---------------+--------+----------+
+
+* S_AXILITE Registers
++---------------+------------------+--------+-------+--------+----------------------------------+----------------------------------------------------------+
+| Interface     | Register         | Offset | Width | Access | Description                      | Bit Fields                                               |
++---------------+------------------+--------+-------+--------+----------------------------------+----------------------------------------------------------+
+| s_axi_control | CTRL             | 0x00   | 32    | RW     | Control signals                  | 0=AP_START 1=AP_DONE 2=AP_IDLE 3=AP_READY 7=AUTO_RESTART |
+| s_axi_control | GIER             | 0x04   | 32    | RW     | Global Interrupt Enable Register | 0=Enable                                                 |
+| s_axi_control | IP_IER           | 0x08   | 32    | RW     | IP Interrupt Enable Register     | 0=CHAN0_INT_EN 1=CHAN1_INT_EN 5=CHAN2_INT_EN             |
+| s_axi_control | IP_ISR           | 0x0c   | 32    | RW     | IP Interrupt Status Register     | 0=CHAN0_INT_ST 1=CHAN1_INT_ST 5=CHAN2_INT_ST             |
+| s_axi_control | F_1              | 0x10   | 32    | W      | Data signal of F                 |                                                          |
+| s_axi_control | F_2              | 0x14   | 32    | W      | Data signal of F                 |                                                          |
+| s_axi_control | D_mat_1          | 0x1c   | 32    | W      | Data signal of D_mat             |                                                          |
+| s_axi_control | D_mat_2          | 0x20   | 32    | W      | Data signal of D_mat             |                                                          |
+| s_axi_control | perm_1           | 0x28   | 32    | W      | Data signal of perm              |                                                          |
+| s_axi_control | perm_2           | 0x2c   | 32    | W      | Data signal of perm              |                                                          |
+| s_axi_control | best_energy      | 0x34   | 32    | R      | Data signal of best_energy       |                                                          |
+| s_axi_control | best_energy_ctrl | 0x38   | 32    | R      | Control signal of best_energy    | 0=best_energy_ap_vld                                     |
+| s_axi_control | beta_start       | 0x44   | 32    | W      | Data signal of beta_start        |                                                          |
+| s_axi_control | beta_step        | 0x4c   | 32    | W      | Data signal of beta_step         |                                                          |
+| s_axi_control | seed             | 0x54   | 32    | W      | Data signal of seed              |                                                          |
+| s_axi_control | num_steps        | 0x5c   | 32    | W      | Data signal of num_steps         |                                                          |
++---------------+------------------+--------+-------+--------+----------------------------------+----------------------------------------------------------+
+
+* TOP LEVEL CONTROL
++-----------+------------+-----------+
+| Interface | Type       | Ports     |
++-----------+------------+-----------+
+| ap_clk    | clock      | ap_clk    |
+| ap_rst_n  | reset      | ap_rst_n  |
+| interrupt | interrupt  | interrupt |
+| ap_ctrl   | ap_ctrl_hs |           |
++-----------+------------+-----------+
+
+
+================================================================
+== SW I/O Information
+================================================================
+* Top Function Arguments
++-------------+-----------+------------------------------------+
+| Argument    | Direction | Datatype                           |
++-------------+-----------+------------------------------------+
+| F           | in        | ap_int<16> const *                 |
+| D_mat       | in        | ap_int<16> const *                 |
+| perm        | inout     | ap_uint<8>*                        |
+| best_energy | out       | ap_int<32>&                        |
+| beta_start  | in        | ap_fixed<16, 8, AP_RND, AP_SAT, 0> |
+| beta_step   | in        | ap_fixed<16, 8, AP_RND, AP_SAT, 0> |
+| seed        | in        | ap_uint<16>                        |
+| num_steps   | in        | int                                |
++-------------+-----------+------------------------------------+
+
+* SW-to-HW Mapping
++-------------+---------------+-----------+----------+--------------------------------------------+
+| Argument    | HW Interface  | HW Type   | HW Usage | HW Info                                    |
++-------------+---------------+-----------+----------+--------------------------------------------+
+| F           | m_axi_gmem0   | interface |          |                                            |
+| F           | s_axi_control | register  | offset   | name=F_1 offset=0x10 range=32              |
+| F           | s_axi_control | register  | offset   | name=F_2 offset=0x14 range=32              |
+| D_mat       | m_axi_gmem1   | interface |          |                                            |
+| D_mat       | s_axi_control | register  | offset   | name=D_mat_1 offset=0x1c range=32          |
+| D_mat       | s_axi_control | register  | offset   | name=D_mat_2 offset=0x20 range=32          |
+| perm        | m_axi_gmem2   | interface |          |                                            |
+| perm        | s_axi_control | register  | offset   | name=perm_1 offset=0x28 range=32           |
+| perm        | s_axi_control | register  | offset   | name=perm_2 offset=0x2c range=32           |
+| best_energy | s_axi_control | register  |          | name=best_energy offset=0x34 range=32      |
+| best_energy | s_axi_control | register  |          | name=best_energy_ctrl offset=0x38 range=32 |
+| beta_start  | s_axi_control | register  |          | name=beta_start offset=0x44 range=32       |
+| beta_step   | s_axi_control | register  |          | name=beta_step offset=0x4c range=32        |
+| seed        | s_axi_control | register  |          | name=seed offset=0x54 range=32             |
+| num_steps   | s_axi_control | register  |          | name=num_steps offset=0x5c range=32        |
++-------------+---------------+-----------+----------+--------------------------------------------+
+
+
+================================================================
+== M_AXI Burst Information
+================================================================
+ Note: All burst requests might be further partitioned into multiple requests during RTL generation based on max_read_burst_length or max_write_burst_length settings.
+
+* Inferred Burst Summary
++--------------+-----------+-----------+--------+-------+------------------------------------------+
+| HW Interface | Loop      | Direction | Length | Width | Location                                 |
++--------------+-----------+-----------+--------+-------+------------------------------------------+
+| m_axi_gmem0  | LOAD_I    | read      | 144    | 16    | Ising_QAP/sources/pdit_qap_sa.cpp:116:10 |
+| m_axi_gmem1  | LOAD_I    | read      | 144    | 16    | Ising_QAP/sources/pdit_qap_sa.cpp:116:10 |
+| m_axi_gmem2  | LOAD_I    | read      | 12     | 8     | Ising_QAP/sources/pdit_qap_sa.cpp:116:10 |
+| m_axi_gmem2  | WRITE_OUT | write     | 12     | 8     | Ising_QAP/sources/pdit_qap_sa.cpp:209:16 |
++--------------+-----------+-----------+--------+-------+------------------------------------------+
+
+* Inferred Bursts and Widening Missed
++--------------+----------+-------------------------------------------------------------------------------------------------------------------+------------------------------------------+
+| HW Interface | Variable | Problem                                                                                                           | Location                                 |
++--------------+----------+-------------------------------------------------------------------------------------------------------------------+------------------------------------------+
+| m_axi_gmem2  | perm     | Could not widen since the size of type 'i8' is greater than or equal to the max_widen_bitwidth threshold of '0'.  | Ising_QAP/sources/pdit_qap_sa.cpp:209:16 |
+| m_axi_gmem0  | F        | Could not widen since the size of type 'i16' is greater than or equal to the max_widen_bitwidth threshold of '0'. | Ising_QAP/sources/pdit_qap_sa.cpp:116:10 |
+| m_axi_gmem1  | D_mat    | Could not widen since the size of type 'i16' is greater than or equal to the max_widen_bitwidth threshold of '0'. | Ising_QAP/sources/pdit_qap_sa.cpp:116:10 |
+| m_axi_gmem2  | perm     | Could not widen since the size of type 'i8' is greater than or equal to the max_widen_bitwidth threshold of '0'.  | Ising_QAP/sources/pdit_qap_sa.cpp:116:10 |
++--------------+----------+-------------------------------------------------------------------------------------------------------------------+------------------------------------------+
+
+
+================================================================
+== Bind Op Report
+================================================================
++--------------------------------------+-----+--------+--------------+-----+--------+---------+
+| Name                                 | DSP | Pragma | Variable     | Op  | Impl   | Latency |
++--------------------------------------+-----+--------+--------------+-----+--------+---------+
+| + pdit_qap_sa                        | 3   |        |              |     |        |         |
+|   add_ln116_fu_1459_p2               | -   |        | add_ln116    | add | fabric | 0       |
+|   sub_ln121_fu_1493_p2               | -   |        | sub_ln121    | sub | fabric | 0       |
+|   add_ln128_fu_1695_p2               | -   |        | add_ln128    | add | fabric | 0       |
+|   sub_ln70_fu_1900_p2                | -   |        | sub_ln70     | sub | fabric | 0       |
+|   sub_ln70_1_fu_1917_p2              | -   |        | sub_ln70_1   | sub | fabric | 0       |
+|   add_ln143_fu_1978_p2               | -   |        | add_ln143    | add | fabric | 0       |
+|   sub_ln70_2_fu_2014_p2              | -   |        | sub_ln70_2   | sub | fabric | 0       |
+|   anchor_V_fu_2020_p2                | -   |        | anchor_V     | add | fabric | 0       |
+|   sub_ln70_3_fu_2080_p2              | -   |        | sub_ln70_3   | sub | fabric | 0       |
+|   j_V_39_fu_2128_p2                  | -   |        | j_V_39       | add | fabric | 0       |
+|   sub_ln70_4_fu_2870_p2              | -   |        | sub_ln70_4   | sub | fabric | 0       |
+|   sub_ln70_5_fu_2887_p2              | -   |        | sub_ln70_5   | sub | fabric | 0       |
+|   mul_mul_16s_16s_32_4_1_U74         | 1   |        | r_V_2        | mul | dsp    | 3       |
+|   p_Val2_69_fu_3368_p2               | -   |        | p_Val2_69    | add | fabric | 0       |
+|   add_ln157_fu_3293_p2               | -   |        | add_ln157    | add | fabric | 0       |
+|   diff_V_fu_2154_p2                  | -   |        | diff_V       | sub | fabric | 0       |
+|   ret_V_fu_4170_p2                   | -   |        | ret_V        | sub | fabric | 0       |
+|   ret_V_1_fu_2228_p2                 | -   |        | ret_V_1      | sub | fabric | 0       |
+|   ret_V_2_fu_2272_p2                 | -   |        | ret_V_2      | sub | fabric | 0       |
+|   ret_V_3_fu_4255_p2                 | -   |        | ret_V_3      | sub | fabric | 0       |
+|   ret_V_4_fu_2420_p2                 | -   |        | ret_V_4      | sub | fabric | 0       |
+|   ret_V_5_fu_2464_p2                 | -   |        | ret_V_5      | sub | fabric | 0       |
+|   ret_V_6_fu_4340_p2                 | -   |        | ret_V_6      | sub | fabric | 0       |
+|   ret_V_7_fu_2612_p2                 | -   |        | ret_V_7      | sub | fabric | 0       |
+|   ret_V_8_fu_2656_p2                 | -   |        | ret_V_8      | sub | fabric | 0       |
+|   ret_V_9_fu_4425_p2                 | -   |        | ret_V_9      | sub | fabric | 0       |
+|   ret_V_10_fu_4600_p2                | -   |        | ret_V_10     | sub | fabric | 0       |
+|   ret_V_11_fu_4644_p2                | -   |        | ret_V_11     | sub | fabric | 0       |
+|   ret_V_12_fu_5324_p2                | -   |        | ret_V_12     | sub | fabric | 0       |
+|   ret_V_13_fu_4788_p2                | -   |        | ret_V_13     | sub | fabric | 0       |
+|   ret_V_14_fu_4832_p2                | -   |        | ret_V_14     | sub | fabric | 0       |
+|   ret_V_15_fu_5407_p2                | -   |        | ret_V_15     | sub | fabric | 0       |
+|   ret_V_16_fu_5474_p2                | -   |        | ret_V_16     | sub | fabric | 0       |
+|   ret_V_17_fu_5538_p2                | -   |        | ret_V_17     | add | fabric | 0       |
+|   shifted_V_fu_5552_p2               | -   |        | shifted_V    | add | fabric | 0       |
+|   ret_V_18_fu_5035_p2                | -   |        | ret_V_18     | add | fabric | 0       |
+|   shifted_V_2_fu_5049_p2             | -   |        | shifted_V_2  | add | fabric | 0       |
+|   ret_V_19_fu_5143_p2                | -   |        | ret_V_19     | add | fabric | 0       |
+|   shifted_V_4_fu_5157_p2             | -   |        | shifted_V_4  | add | fabric | 0       |
+|   ret_V_20_fu_4485_p2                | -   |        | ret_V_20     | add | fabric | 0       |
+|   shifted_V_6_fu_4499_p2             | -   |        | shifted_V_6  | add | fabric | 0       |
+|   ret_V_21_fu_3819_p2                | -   |        | ret_V_21     | add | fabric | 0       |
+|   shifted_V_8_fu_3833_p2             | -   |        | shifted_V_8  | add | fabric | 0       |
+|   ret_V_22_fu_3927_p2                | -   |        | ret_V_22     | add | fabric | 0       |
+|   shifted_V_10_fu_3941_p2            | -   |        | shifted_V_10 | add | fabric | 0       |
+|   ret_V_23_fu_4035_p2                | -   |        | ret_V_23     | add | fabric | 0       |
+|   shifted_V_12_fu_4049_p2            | -   |        | shifted_V_12 | add | fabric | 0       |
+|   curr_e_V_3_fu_5993_p2              | -   |        | curr_e_V_3   | add | fabric | 0       |
+|   ret_V_24_fu_6167_p2                | -   |        | ret_V_24     | add | fabric | 0       |
+|   beta_V_2_fu_6180_p2                | -   |        | beta_V_2     | add | fabric | 0       |
+|  + pdit_qap_sa_Pipeline_LOAD_J       | 0   |        |              |     |        |         |
+|    add_ln119_fu_150_p2               | -   |        | add_ln119    | add | fabric | 0       |
+|    add_ln121_fu_164_p2               | -   |        | add_ln121    | add | fabric | 0       |
+|  + pdit_qap_sa_Pipeline_INIT_E_J     | 1   |        |              |     |        |         |
+|    add_ln129_fu_190_p2               | -   |        | add_ln129    | add | fabric | 0       |
+|    add_ln70_fu_240_p2                | -   |        | add_ln70     | add | fabric | 0       |
+|    add_ln70_1_fu_226_p2              | -   |        | add_ln70_1   | add | fabric | 0       |
+|    mac_muladd_16s_16s_32ns_32_4_1_U9 | 1   |        | mul_ln885    | mul | dsp    | 3       |
+|    mac_muladd_16s_16s_32ns_32_4_1_U9 | 1   |        | curr_e_V     | add | dsp    | 3       |
+|  + pdit_qap_sa_Pipeline_MAC_LOOP     | 1   |        |              |     |        |         |
+|    add_ln168_fu_268_p2               | -   |        | add_ln168    | add | fabric | 0       |
+|    add_ln70_fu_312_p2                | -   |        | add_ln70     | add | fabric | 0       |
+|    add_ln70_1_fu_322_p2              | -   |        | add_ln70_1   | add | fabric | 0       |
+|    am_submul_16s_16s_17s_31_4_1_U30  | 1   |        | sub_ln885    | sub | dsp    | 3       |
+|    add_ln70_2_fu_342_p2              | -   |        | add_ln70_2   | add | fabric | 0       |
+|    add_ln70_3_fu_351_p2              | -   |        | add_ln70_3   | add | fabric | 0       |
+|    sub_ln885_1_fu_376_p2             | -   |        | sub_ln885_1  | sub | fabric | 0       |
+|    am_submul_16s_16s_17s_31_4_1_U30  | 1   |        | mul_ln885    | mul | dsp    | 3       |
+|    dE_V_1_fu_400_p2                  | -   |        | dE_V_1       | add | fabric | 0       |
+|  + pdit_qap_sa_Pipeline_WRITE_OUT    | 0   |        |              |     |        |         |
+|    add_ln209_fu_182_p2               | -   |        | add_ln209    | add | fabric | 0       |
++--------------------------------------+-----+--------+--------------+-----+--------+---------+
+
+
+================================================================
+== Bind Storage Report
+================================================================
++----------------------+------+------+--------+------------------+---------+------+---------+
+| Name                 | BRAM | URAM | Pragma | Variable         | Storage | Impl | Latency |
++----------------------+------+------+--------+------------------+---------+------+---------+
+| + pdit_qap_sa        | 8    | 0    |        |                  |         |      |         |
+|   F_loc_V_U          | 1    | -    |        | F_loc_V          | ram_s2p | auto | 1       |
+|   D_loc_V_U          | 1    | -    |        | D_loc_V          | ram_s2p | auto | 1       |
+|   corr_lut_i_i_U     | -    | -    |        | corr_lut_i_i     | rom_1p  | auto | 1       |
+|   corr_lut_i20_i_U   | -    | -    |        | corr_lut_i20_i   | rom_1p  | auto | 1       |
+|   corr_lut_i276_i_U  | -    | -    |        | corr_lut_i276_i  | rom_1p  | auto | 1       |
+|   corr_lut_i532_i_U  | -    | -    |        | corr_lut_i532_i  | rom_1p  | auto | 1       |
+|   corr_lut_i788_i_U  | -    | -    |        | corr_lut_i788_i  | rom_1p  | auto | 1       |
+|   corr_lut_i1044_i_U | -    | -    |        | corr_lut_i1044_i | rom_1p  | auto | 1       |
+|   sig_lut_i_i_U      | -    | -    |        | sig_lut_i_i      | rom_1p  | auto | 1       |
+|   sig_lut_i1439_i_U  | -    | -    |        | sig_lut_i1439_i  | rom_1p  | auto | 1       |
+|   sig_lut_i1667_i_U  | -    | -    |        | sig_lut_i1667_i  | rom_1p  | auto | 1       |
+|   sig_lut_i1895_i_U  | -    | -    |        | sig_lut_i1895_i  | rom_1p  | auto | 1       |
+|   sig_lut_i2123_i_U  | -    | -    |        | sig_lut_i2123_i  | rom_1p  | auto | 1       |
+|   sig_lut_i2351_i_U  | -    | -    |        | sig_lut_i2351_i  | rom_1p  | auto | 1       |
+|   sig_lut_i2579_i_U  | -    | -    |        | sig_lut_i2579_i  | rom_1p  | auto | 1       |
++----------------------+------+------+--------+------------------+---------+------+---------+
+
+
+================================================================
+== User Pragma Report
+================================================================
+* Valid Pragma Syntax
++-----------------+--------------------------------------------+-------------------------------------------------------------------+
+| Type            | Options                                    | Location                                                          |
++-----------------+--------------------------------------------+-------------------------------------------------------------------+
+| inline          |                                            | Ising_QAP/sources/pdit_qap_sa.cpp:5 in step_lfsr                  |
+| inline          |                                            | Ising_QAP/sources/pdit_qap_sa.cpp:14 in jacobian_min              |
+| inline          |                                            | Ising_QAP/sources/pdit_qap_sa.cpp:29 in sigmoid_thresh            |
+| inline          |                                            | Ising_QAP/sources/pdit_qap_sa.cpp:45 in sample_pdit_tree          |
+| interface       | m_axi port=F offset=slave bundle=gmem0     | Ising_QAP/sources/pdit_qap_sa.cpp:98 in pdit_qap_sa, F            |
+| interface       | m_axi port=D_mat offset=slave bundle=gmem1 | Ising_QAP/sources/pdit_qap_sa.cpp:99 in pdit_qap_sa, D_mat        |
+| interface       | m_axi port=perm offset=slave bundle=gmem2  | Ising_QAP/sources/pdit_qap_sa.cpp:100 in pdit_qap_sa, perm        |
+| interface       | s_axilite port=best_energy                 | Ising_QAP/sources/pdit_qap_sa.cpp:101 in pdit_qap_sa, best_energy |
+| interface       | s_axilite port=beta_start                  | Ising_QAP/sources/pdit_qap_sa.cpp:102 in pdit_qap_sa, beta_start  |
+| interface       | s_axilite port=beta_step                   | Ising_QAP/sources/pdit_qap_sa.cpp:103 in pdit_qap_sa, beta_step   |
+| interface       | s_axilite port=seed                        | Ising_QAP/sources/pdit_qap_sa.cpp:104 in pdit_qap_sa, seed        |
+| interface       | s_axilite port=num_steps                   | Ising_QAP/sources/pdit_qap_sa.cpp:105 in pdit_qap_sa, num_steps   |
+| interface       | s_axilite port=return                      | Ising_QAP/sources/pdit_qap_sa.cpp:106 in pdit_qap_sa, return      |
+| array_partition | variable=p complete dim=1                  | Ising_QAP/sources/pdit_qap_sa.cpp:112 in pdit_qap_sa, p           |
+| array_partition | variable=p_best complete dim=1             | Ising_QAP/sources/pdit_qap_sa.cpp:113 in pdit_qap_sa, p_best      |
+| pipeline        | II=1                                       | Ising_QAP/sources/pdit_qap_sa.cpp:120 in pdit_qap_sa              |
+| pipeline        | II=1                                       | Ising_QAP/sources/pdit_qap_sa.cpp:130 in pdit_qap_sa              |
+| array_partition | variable=cand_j complete                   | Ising_QAP/sources/pdit_qap_sa.cpp:147 in pdit_qap_sa, cand_j      |
+| array_partition | variable=delta_E complete                  | Ising_QAP/sources/pdit_qap_sa.cpp:148 in pdit_qap_sa, delta_E     |
+| array_partition | variable=scaled_E complete                 | Ising_QAP/sources/pdit_qap_sa.cpp:149 in pdit_qap_sa, scaled_E    |
+| pipeline        | II=1                                       | Ising_QAP/sources/pdit_qap_sa.cpp:169 in pdit_qap_sa              |
+| unroll          |                                            | Ising_QAP/sources/pdit_qap_sa.cpp:193 in pdit_qap_sa              |
+| pipeline        | II=1                                       | Ising_QAP/sources/pdit_qap_sa.cpp:210 in pdit_qap_sa              |
++-----------------+--------------------------------------------+-------------------------------------------------------------------+
+
+

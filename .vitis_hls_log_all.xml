@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vivadoHLSLog:LogRoot xmlns:vivadoHLSLog="www.xilinx.com/vivadoHLSLog">
+  <errorLogs>
+    <logs>
+      <synLog/>
+      <simLog/>
+      <mgLog/>
+      <packageLog/>
+      <csimLog/>
+    </logs>
+  </errorLogs>
+  <warningLogs>
+    <logs>
+      <synLog>
+        <logs message="WARNING: [RTGEN 206-101] Design contains AXI ports. Reset is fixed to synchronous and active low." projectName="Ising_QAP" solutionName="sol_annealing" date="2026-11-26T16:47:59.630+0800" type="Warning"/>
+        <logs message="WARNING: [RTGEN 206-101] Setting dangling out port 'pdit_qap_sa_Pipeline_WRITE_OUT/m_axi_gmem2_BREADY' to 0." projectName="Ising_QAP" solutionName="sol_annealing" date="2026-11-26T16:47:59.318+0800" type="Warning"/>
+        <logs message="WARNING: [RTGEN 206-101] Setting dangling out port 'pdit_qap_sa_Pipeline_WRITE_OUT/m_axi_gmem2_AWUSER' to 0." projectName="Ising_QAP" solutionName="sol_annealing" date="2026-11-26T16:47:59.292+0800" type="Warning"/>
+        <logs message="WARNING: [RTGEN 206-101] Setting dangling out port 'pdit_qap_sa_Pipeline_WRITE_OUT/m_axi_gmem2_AWREGION' to 0." projectName="Ising_QAP" solutionName="sol_annealing" date="2026-11-26T16:47:59.258+0800" type="Warning"/>
+        <logs message="WARNING: [RTGEN 206-101] Setting dangling out port 'pdit_qap_sa_Pipeline_WRITE_OUT/m_axi_gmem2_AWQOS' to 0." projectName="Ising_QAP" solutionName="sol_annealing" date="2026-11-26T16:47:59.238+0800" type="Warning"/>
+        <logs message="WARNING: [RTGEN 206-101] Setting dangling out port 'pdit_qap_sa_Pipeline_WRITE_OUT/m_axi_gmem2_AWPROT' to 0." projectName="Ising_QAP" solutionName="sol_annealing" date="2026-11-26T16:47:59.191+0800" type="Warning"/>
+        <logs message="WARNING: [RTGEN 206-101] Setting dangling out port 'pdit_qap_sa_Pipeline_WRITE_OUT/m_axi_gmem2_AWCACHE' to 0." projectName="Ising_QAP" solutionName="sol_annealing" date="2026-11-26T16:47:59.162+0800" type="Warning"/>
+        <logs message="WARNING: [RTGEN 206-101] Setting dangling out port 'pdit_qap_sa_Pipeline_WRITE_OUT/m_axi_gmem2_AWLOCK' to 0." projectName="Ising_QAP" solutionName="sol_annealing" date="2026-11-26T16:47:59.128+0800" type="Warning"/>
+        <logs message="WARNING: [RTGEN 206-101] Setting dangling out port 'pdit_qap_sa_Pipeline_WRITE_OUT/m_axi_gmem2_AWBURST' to 0." projectName="Ising_QAP" solutionName="sol_annealing" date="2026-11-26T16:47:59.102+0800" type="Warning"/>
+        <logs message="WARNING: [RTGEN 206-101] Setting dangling out port 'pdit_qap_sa_Pipeline_WRITE_OUT/m_axi_gmem2_AWSIZE' to 0." projectName="Ising_QAP" solutionName="sol_annealing" date="2026-11-26T16:47:59.069+0800" type="Warning"/>
+        <logs message="WARNING: [RTGEN 206-101] Setting dangling out port 'pdit_qap_sa_Pipeline_WRITE_OUT/m_axi_gmem2_AWLEN' to 0." projectName="Ising_QAP" solutionName="sol_annealing" date="2026-11-26T16:47:59.045+0800" type="Warning"/>
+        <logs message="WARNING: [RTGEN 206-101] Setting dangling out port 'pdit_qap_sa_Pipeline_WRITE_OUT/m_axi_gmem2_AWID' to 0." projectName="Ising_QAP" solutionName="sol_annealing" date="2026-11-26T16:47:59.019+0800" type="Warning"/>
+        <logs message="WARNING: [RTGEN 206-101] Setting dangling out port 'pdit_qap_sa_Pipeline_WRITE_OUT/m_axi_gmem2_AWADDR' to 0." projectName="Ising_QAP" solutionName="sol_annealing" date="2026-11-26T16:47:58.977+0800" type="Warning"/>
+        <logs message="WARNING: [RTGEN 206-101] Setting dangling out port 'pdit_qap_sa_Pipeline_WRITE_OUT/m_axi_gmem2_AWVALID' to 0." projectName="Ising_QAP" solutionName="sol_annealing" date="2026-11-26T16:47:58.947+0800" type="Warning"/>
+        <logs message="WARNING: [RTGEN 206-101] Setting dangling out port 'pdit_qap_sa_Pipeline_LOAD_J/m_axi_gmem1_ARUSER' to 0." projectName="Ising_QAP" solutionName="sol_annealing" date="2026-11-26T16:47:57.499+0800" type="Warning"/>
+        <logs message="WARNING: [RTGEN 206-101] Setting dangling out port 'pdit_qap_sa_Pipeline_LOAD_J/m_axi_gmem1_ARREGION' to 0." projectName="Ising_QAP" solutionName="sol_annealing" date="2026-11-26T16:47:57.477+0800" type="Warning"/>
+        <logs message="WARNING: [RTGEN 206-101] Setting dangling out port 'pdit_qap_sa_Pipeline_LOAD_J/m_axi_gmem1_ARQOS' to 0." projectName="Ising_QAP" solutionName="sol_annealing" date="2026-11-26T16:47:57.436+0800" type="Warning"/>
+        <logs message="WARNING: [RTGEN 206-101] Setting dangling out port 'pdit_qap_sa_Pipeline_LOAD_J/m_axi_gmem1_ARPROT' to 0." projectName="Ising_QAP" solutionName="sol_annealing" date="2026-11-26T16:47:57.404+0800" type="Warning"/>
+        <logs message="WARNING: [RTGEN 206-101] Setting dangling out port 'pdit_qap_sa_Pipeline_LOAD_J/m_axi_gmem1_ARCACHE' to 0." projectName="Ising_QAP" solutionName="sol_annealing" date="2026-11-26T16:47:57.370+0800" type="Warning"/>
+        <logs message="WARNING: [RTGEN 206-101] Setting dangling out port 'pdit_qap_sa_Pipeline_LOAD_J/m_axi_gmem1_ARLOCK' to 0." projectName="Ising_QAP" solutionName="sol_annealing" date="2026-11-26T16:47:57.343+0800" type="Warning"/>
+        <logs message="WARNING: [RTGEN 206-101] Setting dangling out port 'pdit_qap_sa_Pipeline_LOAD_J/m_axi_gmem1_ARBURST' to 0." projectName="Ising_QAP" solutionName="sol_annealing" date="2026-11-26T16:47:57.309+0800" type="Warning"/>
+        <logs message="WARNING: [RTGEN 206-101] Setting dangling out port 'pdit_qap_sa_Pipeline_LOAD_J/m_axi_gmem1_ARSIZE' to 0." projectName="Ising_QAP" solutionName="sol_annealing" date="2026-11-26T16:47:57.282+0800" type="Warning"/>
+        <logs message="WARNING: [RTGEN 206-101] Setting dangling out port 'pdit_qap_sa_Pipeline_LOAD_J/m_axi_gmem1_ARLEN' to 0." projectName="Ising_QAP" solutionName="sol_annealing" date="2026-11-26T16:47:57.255+0800" type="Warning"/>
+        <logs message="WARNING: [RTGEN 206-101] Setting dangling out port 'pdit_qap_sa_Pipeline_LOAD_J/m_axi_gmem1_ARID' to 0." projectName="Ising_QAP" solutionName="sol_annealing" date="2026-11-26T16:47:57.218+0800" type="Warning"/>
+        <logs message="WARNING: [RTGEN 206-101] Setting dangling out port 'pdit_qap_sa_Pipeline_LOAD_J/m_axi_gmem1_ARADDR' to 0." projectName="Ising_QAP" solutionName="sol_annealing" date="2026-11-26T16:47:57.193+0800" type="Warning"/>
+        <logs message="WARNING: [RTGEN 206-101] Setting dangling out port 'pdit_qap_sa_Pipeline_LOAD_J/m_axi_gmem1_ARVALID' to 0." projectName="Ising_QAP" solutionName="sol_annealing" date="2026-11-26T16:47:57.166+0800" type="Warning"/>
+        <logs message="WARNING: [RTGEN 206-101] Setting dangling out port 'pdit_qap_sa_Pipeline_LOAD_J/m_axi_gmem0_ARUSER' to 0." projectName="Ising_QAP" solutionName="sol_annealing" date="2026-11-26T16:47:57.141+0800" type="Warning"/>
+        <logs message="WARNING: [RTGEN 206-101] Setting dangling out port 'pdit_qap_sa_Pipeline_LOAD_J/m_axi_gmem0_ARREGION' to 0." projectName="Ising_QAP" solutionName="sol_annealing" date="2026-11-26T16:47:57.076+0800" type="Warning"/>
+        <logs message="WARNING: [RTGEN 206-101] Setting dangling out port 'pdit_qap_sa_Pipeline_LOAD_J/m_axi_gmem0_ARQOS' to 0." projectName="Ising_QAP" solutionName="sol_annealing" date="2026-11-26T16:47:57.051+0800" type="Warning"/>
+        <logs message="WARNING: [RTGEN 206-101] Setting dangling out port 'pdit_qap_sa_Pipeline_LOAD_J/m_axi_gmem0_ARPROT' to 0." projectName="Ising_QAP" solutionName="sol_annealing" date="2026-11-26T16:47:57.018+0800" type="Warning"/>
+        <logs message="WARNING: [RTGEN 206-101] Setting dangling out port 'pdit_qap_sa_Pipeline_LOAD_J/m_axi_gmem0_ARCACHE' to 0." projectName="Ising_QAP" solutionName="sol_annealing" date="2026-11-26T16:47:56.992+0800" type="Warning"/>
+        <logs message="WARNING: [RTGEN 206-101] Setting dangling out port 'pdit_qap_sa_Pipeline_LOAD_J/m_axi_gmem0_ARLOCK' to 0." projectName="Ising_QAP" solutionName="sol_annealing" date="2026-11-26T16:47:56.956+0800" type="Warning"/>
+        <logs message="WARNING: [RTGEN 206-101] Setting dangling out port 'pdit_qap_sa_Pipeline_LOAD_J/m_axi_gmem0_ARBURST' to 0." projectName="Ising_QAP" solutionName="sol_annealing" date="2026-11-26T16:47:56.908+0800" type="Warning"/>
+        <logs message="WARNING: [RTGEN 206-101] Setting dangling out port 'pdit_qap_sa_Pipeline_LOAD_J/m_axi_gmem0_ARSIZE' to 0." projectName="Ising_QAP" solutionName="sol_annealing" date="2026-11-26T16:47:56.885+0800" type="Warning"/>
+        <logs message="WARNING: [RTGEN 206-101] Setting dangling out port 'pdit_qap_sa_Pipeline_LOAD_J/m_axi_gmem0_ARLEN' to 0." projectName="Ising_QAP" solutionName="sol_annealing" date="2026-11-26T16:47:56.852+0800" type="Warning"/>
+        <logs message="WARNING: [RTGEN 206-101] Setting dangling out port 'pdit_qap_sa_Pipeline_LOAD_J/m_axi_gmem0_ARID' to 0." projectName="Ising_QAP" solutionName="sol_annealing" date="2026-11-26T16:47:56.823+0800" type="Warning"/>
+        <logs message="WARNING: [RTGEN 206-101] Setting dangling out port 'pdit_qap_sa_Pipeline_LOAD_J/m_axi_gmem0_ARADDR' to 0." projectName="Ising_QAP" solutionName="sol_annealing" date="2026-11-26T16:47:56.774+0800" type="Warning"/>
+        <logs message="WARNING: [RTGEN 206-101] Setting dangling out port 'pdit_qap_sa_Pipeline_LOAD_J/m_axi_gmem0_ARVALID' to 0." projectName="Ising_QAP" solutionName="sol_annealing" date="2026-11-26T16:47:56.735+0800" type="Warning"/>
+        <logs message="WARNING: [HLS 200-1016] The critical path in module 'pdit_qap_sa' consists of the following:&#x9;bus request operation ('empty_44', Ising_QAP/sources/pdit_qap_sa.cpp:209) on port 'gmem2' (Ising_QAP/sources/pdit_qap_sa.cpp:209) [1254]  (7.3 ns)&#xD;&#xA;&#x9;blocking operation 2.47 ns on control path)&#xD;&#xA;&#xA;&#xD;&#xA;Resolution: For help on HLS 200-1016 see www.xilinx.com/cgi-bin/docs/rdoc?v=2021.2;t=hls+guidance;d=200-1016.html" projectName="Ising_QAP" solutionName="sol_annealing" date="2026-11-26T16:47:53.136+0800" type="Warning"/>
+        <logs message="WARNING: [HLS 200-871] Estimated clock period (9.773ns) exceeds the target (target clock period: 10ns, clock uncertainty: 2.7ns, effective delay budget: 7.3ns).&#xD;&#xA;Resolution: For help on HLS 200-871 see www.xilinx.com/cgi-bin/docs/rdoc?v=2021.2;t=hls+guidance;d=200-871.html" projectName="Ising_QAP" solutionName="sol_annealing" date="2026-11-26T16:47:53.090+0800" type="Warning"/>
+        <logs message="WARNING: [HLS 200-960] Cannot flatten loop 'STEP_LOOP' (Ising_QAP/sources/pdit_qap_sa.cpp:136:17) in function 'pdit_qap_sa' the outer loop is not a perfect loop because there is nontrivial logic before entering the inner loop.&#xD;&#xA;Resolution: For help on HLS 200-960 see www.xilinx.com/cgi-bin/docs/rdoc?v=2021.2;t=hls+guidance;d=200-960.html" projectName="Ising_QAP" solutionName="sol_annealing" date="2026-11-26T16:47:49.495+0800" type="Warning"/>
+        <logs message="WARNING: [HLS 200-960] Cannot flatten loop 'CAND_LOOP' in function 'pdit_qap_sa' the outer loop is not a perfect loop because there is nontrivial logic before entering the inner loop.&#xD;&#xA;Resolution: For help on HLS 200-960 see www.xilinx.com/cgi-bin/docs/rdoc?v=2021.2;t=hls+guidance;d=200-960.html" projectName="Ising_QAP" solutionName="sol_annealing" date="2026-11-26T16:47:49.329+0800" type="Warning"/>
+        <logs message="WARNING: [HLS 200-960] Cannot flatten loop 'INIT_E_I' (Ising_QAP/sources/pdit_qap_sa.cpp:127:14) in function 'pdit_qap_sa' the outer loop is not a perfect loop.&#xD;&#xA;Resolution: For help on HLS 200-960 see www.xilinx.com/cgi-bin/docs/rdoc?v=2021.2;t=hls+guidance;d=200-960.html" projectName="Ising_QAP" solutionName="sol_annealing" date="2026-11-26T16:47:49.299+0800" type="Warning"/>
+        <logs message="WARNING: [HLS 200-960] Cannot flatten loop 'LOAD_I' (Ising_QAP/sources/pdit_qap_sa.cpp:116:19) in function 'pdit_qap_sa' the outer loop is not a perfect loop because there is nontrivial logic before entering the inner loop.&#xD;&#xA;Resolution: For help on HLS 200-960 see www.xilinx.com/cgi-bin/docs/rdoc?v=2021.2;t=hls+guidance;d=200-960.html" projectName="Ising_QAP" solutionName="sol_annealing" date="2026-11-26T16:47:49.268+0800" type="Warning"/>
+      </synLog>
+      <simLog/>
+      <mgLog/>
+      <packageLog/>
+      <csimLog>
+        <logs message="WARNING: Bitsize mismatch for ap_[u]int^=ap_[u]int.&#xD;&#xA;Best Energy Found: 578 (Optimal nug12 = 578)&#xD;&#xA;Best Permutation:  7 11 3 4 8 9 1 5 2 10 6 0 " projectName="Ising_QAP" solutionName="sol_annealing" date="2026-11-26T19:02:53.382+0800" type="Warning"/>
+      </csimLog>
+    </logs>
+  </warningLogs>
+</vivadoHLSLog:LogRoot>
